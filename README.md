@@ -21,7 +21,9 @@ AI enthusiast: I like training small models, running AI on the device itself and
 
 ### Open source contributions
 
-- **[blood-browser](https://github.com/context-dot-dev/blood-browser/pull/859):** keeps a made-up token out of the container log
+<!-- contributions:start -->
+- [blood-browser](https://github.com/context-dot-dev/blood-browser)
+<!-- contributions:end -->
 
 [See all my merged pull requests](https://github.com/search?q=author%3Acardimvitor+is%3Apr+is%3Amerged+-user%3Acardimvitor&type=pullrequests)
 
