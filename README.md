@@ -22,6 +22,7 @@ AI enthusiast: I like training small models, running AI on the device itself and
 ### Open source contributions
 
 <!-- contributions:start -->
+- [bhima](https://github.com/third-culture-software/bhima)
 - [blood-browser](https://github.com/context-dot-dev/blood-browser)
 <!-- contributions:end -->
 
