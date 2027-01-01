@@ -19,9 +19,11 @@ AI enthusiast: I like training small models, running AI on the device itself and
 - **[frankenstein-harness](https://github.com/cardimvitor/frankenstein-harness):** a coding agent that checks its own work with builds and tests before handing it over, running on your own model server.
 - **[translation-model](https://github.com/cardimvitor/translation-model):** small offline models that translate city and product names from 16 languages into English. The main one has 0.05B parameters and was trained on a 4-core CPU.
 
-### Open source
+### Open source contributions
 
-I send fixes to open source projects for health, payments and electronic invoices.
+- **[blood-browser](https://github.com/context-dot-dev/blood-browser/pull/859):** keeps a made-up token out of the container log
+
+[See all my merged pull requests](https://github.com/search?q=author%3Acardimvitor+is%3Apr+is%3Amerged+-user%3Acardimvitor&type=pullrequests)
 
 ### Research and education
 
