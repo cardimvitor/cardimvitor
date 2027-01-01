@@ -1,7 +1,8 @@
 """Rewrite the project list between the contributions markers in README.md.
 
 Lists each public project outside the owner's account that merged a pull
-request from the owner, newest merge first. If the search fails, is
+request from the owner, side by side on one line, newest merge first. If the
+search fails, is
 incomplete or finds nothing, the current list stays as it is.
 """
 import json
@@ -55,7 +56,7 @@ def project_list(items):
         merged_at = item["pull_request"]["merged_at"]
         latest[match.groups()] = max(merged_at, latest.get(match.groups(), ""))
     newest_first = sorted(sorted(latest), key=latest.get, reverse=True)
-    return "\n".join(f"- [{name}](https://github.com/{owner}/{name})" for owner, name in newest_first)
+    return " · ".join(f"[{name}](https://github.com/{owner}/{name})" for owner, name in newest_first)
 
 
 def replace_list(readme, projects):

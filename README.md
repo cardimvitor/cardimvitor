@@ -19,18 +19,17 @@ AI enthusiast: I like training small models, running AI on the device itself and
 - **[frankenstein-harness](https://github.com/cardimvitor/frankenstein-harness):** a coding agent that checks its own work with builds and tests before handing it over, running on your own model server.
 - **[translation-model](https://github.com/cardimvitor/translation-model):** small offline models that translate city and product names from 16 languages into English. The main one has 0.05B parameters and was trained on a 4-core CPU.
 
-### Open source contributions
-
-<!-- contributions:start -->
-- [bhima](https://github.com/third-culture-software/bhima)
-- [blood-browser](https://github.com/context-dot-dev/blood-browser)
-<!-- contributions:end -->
-
-[See all my merged pull requests](https://github.com/search?q=author%3Acardimvitor+is%3Apr+is%3Amerged+-user%3Acardimvitor&type=pullrequests)
-
 ### Research and education
 
 - Co-author of [Choosing the Right Git Workflow](https://arxiv.org/abs/2507.08943), presented at SBES 2025
 - B.S. in Information Systems, UFPE
 
 [LinkedIn](https://www.linkedin.com/in/vitorcardim/)
+
+### Open source contributions
+
+<!-- contributions:start -->
+[bhima](https://github.com/third-culture-software/bhima) · [blood-browser](https://github.com/context-dot-dev/blood-browser)
+<!-- contributions:end -->
+
+[See all my merged pull requests](https://github.com/search?q=author%3Acardimvitor+is%3Apr+is%3Amerged+-user%3Acardimvitor&type=pullrequests)
