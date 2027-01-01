@@ -1,0 +1,31 @@
+# Hi, I'm Vitor
+
+Senior software engineer in Recife, Brazil, with 8+ years of experience. I make systems faster, simpler to scale and cheaper to run, and I help teams get more out of AI.
+
+AI enthusiast: I like training small models, running AI on the device itself and building with coding agents.
+
+### What I do
+
+- **AI adoption:** I trained my company to work with AI and evaluated the models on the market to choose the right ones.
+- **No AI lock-in:** in my own projects I use whatever works best at the moment, mixing local and frontier models.
+- **Technical consulting:** I advise teams on technical decisions and lead client meetings as the single point of contact.
+- **Architecture and security:** I drive architecture and security improvements across systems.
+- **Performance:** work that took hours now runs in minutes, and waits of minutes became near-instant. I got those results before AI, and today I use AI to go further and scale better.
+- **World-class systems:** platforms for global brands, built to be scalable, fast and reliable.
+- **Tools:** Azure, AWS and Google Cloud.
+
+### Projects, built with AI coding agents
+
+- **[frankenstein-harness](https://github.com/cardimvitor/frankenstein-harness):** a coding agent that checks its own work with builds and tests before handing it over, running on your own model server.
+- **[translation-model](https://github.com/cardimvitor/translation-model):** small offline models that translate city and product names from 16 languages into English. The main one has 0.05B parameters and was trained on a 4-core CPU.
+
+### Open source
+
+I send fixes to open source projects for health, payments and electronic invoices.
+
+### Research and education
+
+- Co-author of [Choosing the Right Git Workflow](https://arxiv.org/abs/2507.08943), presented at SBES 2025
+- B.S. in Information Systems, UFPE
+
+[LinkedIn](https://www.linkedin.com/in/vitorcardim/)
