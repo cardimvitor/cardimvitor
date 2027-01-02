@@ -18,6 +18,12 @@ AI enthusiast: I like training small models, running AI on the device itself and
 
 - **[frankenstein-harness](https://github.com/cardimvitor/frankenstein-harness):** a coding agent that checks its own work with builds and tests before handing it over, running on your own model server.
 - **[translation-model](https://github.com/cardimvitor/translation-model):** small offline models that translate city and product names from 16 languages into English. The main one has 0.05B parameters and was trained on a 4-core CPU.
+- **[GitHub-unified-agents](https://github.com/cardimvitor/GitHub-unified-agents):** mobile-first Expo/React Native control center to plan, trigger, and review GitHub-powered AI coding agents (Claude Code, Codex, DeepSeek).
+- **[TK — Token Killer](https://github.com/cardimvitor/Compression)** ([VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=cardimvitor.tk-token-killer)): streamlined Rust CLI and VS Code extension that compresses noisy command output to save 60–90% of AI assistant tokens (based on [rtk-ai/rtk](https://github.com/rtk-ai/rtk)).
+
+### Published packages
+
+- **[FeatureFlags.AdaptiveLogging](https://www.nuget.org/packages/FeatureFlags.AdaptiveLogging)** (NuGet): adaptive logging based on feature flags for .NET.
 
 ### Research and education
 
