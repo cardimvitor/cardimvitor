@@ -35,7 +35,7 @@ AI enthusiast: I like training small models, running AI on the device itself and
 ### Open source contributions
 
 <!-- contributions:start -->
-[zapcooking](https://github.com/zapcooking/frontend) · [OpenCare](https://github.com/NexaFlowFrance/OpenCare) · [bhima](https://github.com/third-culture-software/bhima) · [blood-browser](https://github.com/context-dot-dev/blood-browser)
+[juntagrico](https://github.com/juntagrico/juntagrico) · [nmf-app](https://github.com/NMF-earth/nmf-app) · [clarvia-graph](https://github.com/clarvia-org/clarvia-graph) · [climate-triage](https://github.com/protontypes/climate-triage) · [search-management-map](https://github.com/canterbury-air-patrol/search-management-map) · [MegaDetector](https://github.com/agentmorris/MegaDetector) · [zapcooking](https://github.com/zapcooking/frontend) · [OpenCare](https://github.com/NexaFlowFrance/OpenCare) · [bhima](https://github.com/third-culture-software/bhima) · [blood-browser](https://github.com/context-dot-dev/blood-browser)
 <!-- contributions:end -->
 
 [See all my merged pull requests](https://github.com/search?q=author%3Acardimvitor+is%3Apr+is%3Amerged+-user%3Acardimvitor&type=pullrequests)
