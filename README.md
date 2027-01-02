@@ -29,7 +29,7 @@ AI enthusiast: I like training small models, running AI on the device itself and
 ### Open source contributions
 
 <!-- contributions:start -->
-[zapcooking](https://github.com/zapcooking/frontend) · [bhima](https://github.com/third-culture-software/bhima) · [blood-browser](https://github.com/context-dot-dev/blood-browser)
+[zapcooking](https://github.com/zapcooking/frontend) · [OpenCare](https://github.com/NexaFlowFrance/OpenCare) · [bhima](https://github.com/third-culture-software/bhima) · [blood-browser](https://github.com/context-dot-dev/blood-browser)
 <!-- contributions:end -->
 
 [See all my merged pull requests](https://github.com/search?q=author%3Acardimvitor+is%3Apr+is%3Amerged+-user%3Acardimvitor&type=pullrequests)

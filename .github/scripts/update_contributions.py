@@ -19,6 +19,12 @@ MAX_RESULTS = 1000  # the search API returns no more than this
 # Repository names that say nothing on their own: show the owner instead.
 GENERIC_NAMES = {"api", "app", "backend", "docs", "frontend", "server", "web", "website"}
 
+# Accepted contributions that the search misses, because the maintainer merged
+# the commit through another pull request: (owner, name) and the merge date.
+EXTRA_PROJECTS = {
+    ("NexaFlowFrance", "OpenCare"): "2027-01-01T20:12:41Z",  # PR 102, merged through PR 105
+}
+
 
 def fetch_page(user, page):
     query = f"author:{user} is:pr is:merged is:public -user:{user}"
@@ -53,7 +59,7 @@ def label(owner, name):
 
 
 def project_list(items):
-    latest = {}
+    latest = dict(EXTRA_PROJECTS)
     for item in items:
         match = REPO_URL.fullmatch(item["repository_url"])
         if not match:
