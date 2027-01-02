@@ -2,8 +2,7 @@
 
 Lists each public project outside the owner's account that merged a pull
 request from the owner, side by side on one line, newest merge first. If the
-search fails, is
-incomplete or finds nothing, the current list stays as it is.
+search fails, is incomplete or finds nothing, the current list stays as it is.
 """
 import json
 import os
@@ -17,6 +16,8 @@ END = "<!-- contributions:end -->"
 REPO_URL = re.compile(r"https://api\.github\.com/repos/([A-Za-z0-9._-]+)/([A-Za-z0-9._-]+)")
 PER_PAGE = 100
 MAX_RESULTS = 1000  # the search API returns no more than this
+# Repository names that say nothing on their own: show the owner instead.
+GENERIC_NAMES = {"api", "app", "backend", "docs", "frontend", "server", "web", "website"}
 
 
 def fetch_page(user, page):
@@ -47,6 +48,10 @@ def merged_pull_requests(user, fetch=fetch_page):
         page += 1
 
 
+def label(owner, name):
+    return owner if name.lower() in GENERIC_NAMES else name
+
+
 def project_list(items):
     latest = {}
     for item in items:
@@ -56,7 +61,7 @@ def project_list(items):
         merged_at = item["pull_request"]["merged_at"]
         latest[match.groups()] = max(merged_at, latest.get(match.groups(), ""))
     newest_first = sorted(sorted(latest), key=latest.get, reverse=True)
-    return " · ".join(f"[{name}](https://github.com/{owner}/{name})" for owner, name in newest_first)
+    return " · ".join(f"[{label(owner, name)}](https://github.com/{owner}/{name})" for owner, name in newest_first)
 
 
 def replace_list(readme, projects):
